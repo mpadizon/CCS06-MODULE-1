@@ -1,10 +1,10 @@
-# Student Profile | CCS06 – Web Development Foundations
+# Student Profile | CCS06 – Web Development Foundations (Module 1)
 
 A simple and interactive Student Profile webpage developed as part of **CCS06 – Web Development Foundations**. This project demonstrates fundamental front-end web development concepts using HTML, CSS, JavaScript, and TypeScript.
 
 ## 📌 Project Overview
 
-The Student Profile project is a basic web application built to practice the fundamentals of front-end web development. It features an interactive welcome section where users can enter their names and receive personalized greetings, alongside an overview of CCS06 and its core learning objectives. 
+The Student Profile project is a basic web application built to practice the fundamentals of front-end web development. It features an interactive welcome section where users can enter their names and receive personalized greetings, alongside an overview of CCS06 and its core learning objectives.
 
 Through this project, I practiced structuring webpages, styling layouts, handling user interaction via DOM manipulation, and writing foundational TypeScript code.
 
@@ -30,16 +30,16 @@ Through this project, I practiced structuring webpages, styling layouts, handlin
 ## 📂 Project Structure
 
 ```text
-student-profile/
+CCS06-MODULE-1/
 │
-├── index.html          # Main webpage structure
-├── style.css           # Website styling and layout
-├── app.js              # JavaScript functionality
-│
-├── basics.ts / .js     # Basic TypeScript examples and compiled JS
-├── profile.ts / .js    # TypeScript DOM interaction example and compiled JS
-│
-├── package.json        # Project information and dependencies
-├── package-lock.json   # Dependency lock file
-├── LICENSE             # MIT License
-└── README.md           # Project documentation
+└── student-profile/
+    ├── index.html          # Main webpage structure
+    ├── style.css           # Website styling and layout
+    ├── app.js              # JavaScript functionality
+    │
+    ├── basics.ts / .js     # Basic TypeScript examples and compiled JS
+    ├── profile.ts / .js    # TypeScript DOM interaction example and compiled JS
+    │
+    ├── package.json        # Project information and dependencies
+    ├── package-lock.json   # Dependency lock file
+    └── README.md           # Project documentation
